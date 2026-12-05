@@ -152,7 +152,7 @@
 | 12 | 日本商工会議所・三井住友海上（洲本商工会議所サイトに掲載） | 日本商工会議所 サイバー保険制度（サイバープロテクター）パンフレット | 2025年4月以降始期加入用（掲載は2025-12） | https://www.sumoto-cci.org/wp/wp-content/uploads/2025/12/cyber_mitsuisumitomo202512.pdf | 一次（本文確認済み） |
 | 13 | AIG損保 | IT事業者向け業務過誤賠償責任保険パンフレット | 2017.10版約款（2018年1月1日以降始期用） | https://www.aig.co.jp/content/dam/aig-sonpo/apac/japan/products/sme/documents/5A1-12H.pdf | 一次（古い版。本文確認済み） |
 | 14 | 柳平大樹（論文本文の表記：東京大学大学院法学政治学研究科）。日本保険学会サイト（js-is.org）に掲載されたPDF。掲載形態（学会誌か報告資料か）は未確認 | AI保険の法的課題と展望 ――海外動向の分析を中心に―― | 2026-03 | https://www.js-is.org/wp-content/uploads/2026/03/9d32ba44d4e02baa8c49fed4b2b5ea96.pdf | 学術（本文確認済み） |
-| 15 | あいおいニッセイ同和損保 | 2015年のサイバー保険共同開発に関するリリース | 2015-09-02 | https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2015/news_2015090200258.pdf | 一次（存在と要旨を確認） |
+| 15 | あいおいニッセイ同和損保 | （正式タイトル未記録）2015年のサイバー保険共同開発に関するリリース | 2015-09-02 | https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2015/news_2015090200258.pdf | 一次（存在と要旨を確認） |
 
 ## 出典照合の記録（2026-12-05）
 
