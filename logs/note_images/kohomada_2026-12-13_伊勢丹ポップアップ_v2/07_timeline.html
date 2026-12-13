@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="common.css">
+<style>
+.canvas{padding-left:0;padding-right:0;}
+.inner{padding:0 40px;}
+.row{display:grid;grid-template-columns:360px 400px 400px;column-gap:20px;padding:0 40px;}
+.row.up{align-items:end;}
+.row.down{align-items:start;}
+.ev{position:relative;background:#fff;border:2px solid #CFC8BB;border-radius:12px;padding:14px 14px;}
+.ev .ym{font-size:28px;font-weight:700;color:var(--navy);}
+.ev .tx{font-size:28px;line-height:1.5;}
+.lead{position:absolute;width:3px;background:var(--navy);}
+.up .lead{top:100%;height:40px;}
+.down .lead{bottom:100%;height:88px;}
+.axis{position:relative;height:84px;}
+.axis svg{position:absolute;left:0;top:0;}
+.yr{position:absolute;top:22px;font-size:28px;font-weight:700;color:var(--gold);background:var(--base);border:2px solid var(--gold);border-radius:20px;padding:0 10px;line-height:36px;}
+.nw{white-space:nowrap;}
+.omit{position:absolute;left:690px;top:50px;width:180px;font-size:22px;line-height:1.3;text-align:center;color:#555;}
+</style></head><body>
+<div class="canvas">
+ <div class="inner"><h1 class="title">伊勢丹新宿店に関する情報の時点</h1></div>
+ <div class="row up" style="margin-top:10px;">
+  <div class="ev"><div class="ym">2020年3月</div><div class="tx">イセタン ザ・スペース 開設（本館2階）</div><div class="lead" style="left:188px;"></div></div>
+  <div class="ev"><div class="ym">2020年9月</div><div class="tx">イセタンシード-デイリーインデックス- 開設（本館1階）</div><div class="lead" style="left:48px;"></div></div>
+  <div class="ev"><div class="ym">2026年8月</div><div class="tx">ポップアップの開催例（<span class="nw">本館2階 センターパーク</span>）</div><div class="lead" style="left:218px;"></div></div>
+ </div>
+ <div class="axis">
+  <svg width="1280" height="84" viewBox="0 0 1280 84">
+   <g stroke="#1F3A5F" stroke-width="4" fill="none">
+    <line x1="40" y1="40" x2="690" y2="40"/>
+    <path d="M690 40 q10 -14 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>
+    <line x1="870" y1="40" x2="1230" y2="40"/>
+    <path d="M1222 32 L1238 40 L1222 48" />
+   </g>
+   <g fill="#1F3A5F"><circle cx="230" cy="40" r="9"/><circle cx="350" cy="40" r="9"/><circle cx="470" cy="40" r="9"/><circle cx="665" cy="40" r="9"/><circle cx="1060" cy="40" r="9"/><circle cx="1162" cy="40" r="9"/></g>
+   <g fill="#B08A4E"><circle cx="50" cy="40" r="13"/><circle cx="520" cy="40" r="13"/><circle cx="885" cy="40" r="13"/></g>
+  </svg>
+  <div class="yr" style="left:68px;">2020年</div>
+  <div class="yr" style="left:538px;">2021年</div>
+  <div class="yr" style="left:903px;">2026年</div>
+  <div class="omit">（<span class="nw">2022〜2025年</span>は省略）</div>
+ </div>
+ <div class="row down" style="margin-top:42px;">
+  <div class="ev"><div class="lead" style="left:308px;"></div><div class="ym">2020年8月</div><div class="tx">リ・スタイル 刷新</div></div>
+  <div class="ev"><div class="lead" style="left:243px;"></div><div class="ym">2021年3月</div><div class="tx">「Isetan Noasobi」開催（本館2階 センターパーク／ザ・ステージ#2）</div></div>
+  <div class="ev"><div class="lead" style="left:320px;"></div><div class="ym">2026年12月</div><div class="tx">ポップアップの開催例（<span class="nw">本館2階 センターパーク</span>／<span class="nw">ザ・ステージ#2</span>、<span class="nw">本館3階 リ・スタイル</span>）</div></div>
+ </div>
+ <div class="inner">
+  <p class="note">※ 年の違う情報を、同じ「いまの姿」として読まないよう注意が必要です。</p>
+  <div class="footer"><span>出典：参考情報の出典に基づき作成／2026年12月13日時点の公開情報</span><span class="co">株式会社コホマダ</span></div>
+ </div>
+</div></body></html>
