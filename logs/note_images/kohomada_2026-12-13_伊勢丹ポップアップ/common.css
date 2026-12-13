@@ -1,0 +1,9 @@
+:root{--navy:#1F3A5F;--base:#F5F2EC;--ink:#222222;--gold:#B08A4E;--gray:#8A8A8A;--lgray:#E6E3DD;}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{background:#fff;}
+body{font-family:"Noto Sans CJK JP","Noto Sans JP",sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;word-break:auto-phrase;line-break:strict;}
+.canvas{width:1280px;background:var(--base);padding:56px 40px 36px;position:relative;}
+h1.title{font-size:46px;font-weight:700;color:var(--navy);line-height:1.35;padding-left:22px;border-left:8px solid var(--gold);margin-bottom:36px;}
+.note{font-size:28px;line-height:1.6;margin-top:26px;}
+.footer{display:flex;justify-content:space-between;align-items:flex-end;margin-top:36px;padding-top:16px;border-top:1px solid #CFC8BB;font-size:21px;color:#555;}
+.footer .co{color:var(--navy);font-weight:700;}
