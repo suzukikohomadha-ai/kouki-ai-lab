@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><link rel="stylesheet" href="../_template/base.css"><style>.src{padding-left:290px;font-size:19px}</style>
+<style>.step{font-size:25px}.step ul{padding-left:30px}.formula{margin-top:30px;font-size:30px;text-align:center;color:#1F3A5F;font-weight:700;border:3px dashed #E8A33D;border-radius:12px;padding:16px}</style></head><body>
+<div class="fig">
+<div class="title">請求は「入力＋出力」の量で決まる</div>
+<div class="sub">トークン＝AIが文章を処理する単位。1回のやり取りで数えられるもの</div>
+<div class="body">
+<div class="steps">
+<div class="step"><h3>入力トークン</h3><ul><li>質問文</li><li>添付した資料</li><li>それまでの会話履歴</li><li>システムの指示文</li></ul></div>
+<div class="arrow">→</div>
+<div class="step"><h3>AIモデル</h3>モデルごとに<br>単価が異なる<br>（100万トークン<br>あたりの価格）</div>
+<div class="arrow">→</div>
+<div class="step hl"><h3>出力トークン</h3><ul><li>表示される回答</li><li>表示されない<br>「思考」部分も<br>出力として課金<br>（一部モデル）</li></ul></div>
+</div>
+<div class="formula">請求額 ＝ 入力トークン数×入力単価 ＋ 出力トークン数×出力単価</div>
+</div>
+<div class="src">出典：OpenAI「Reasoning models」ほか、Anthropic「Pricing」（2026年12月）</div>
+<div class="brand">株式会社コホマダ</div>
+</div></body></html>
