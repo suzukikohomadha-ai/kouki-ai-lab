@@ -1,4 +1,4 @@
-# note本文（リライト版 v1）：AI導入後の社内ルール整備とベンダー選定
+# note本文（リライト版 v2）：AI導入後の社内ルール整備とベンダー選定
 
 - 事業タグ：kohomada／slug：ai-after-adoption／媒体：note（マガジン：AI-DX導入／種別：無料）
 - 対象Notionページ：https://app.notion.com/p/427040888e9781feb0a4c2d162735a4a
