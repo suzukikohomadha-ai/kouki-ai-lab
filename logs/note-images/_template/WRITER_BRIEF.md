@@ -22,7 +22,7 @@
 
 ## 図解の作り方
 - 各HTMLは `<link rel="stylesheet" href="../_template/base.css">` を読み込み、`<div class="fig">` の中に `.title`（結論・20字以内）／`.sub`（任意）／`.body`／`.src`（出典：発行主体「資料名」年月）／`.brand`（株式会社コホマダ）を置く
-- 使えるクラス：`table`、棒グラフ（`.bar-row .bar-label .bar-track .bar(.hl) .bar-val`、幅は％で値に比例・0起点）、`.steps .step(.hl) .arrow`、`.check`。足りなければ各HTML内に `<style>` を追加してよい（濃紺 #1F3A5F／アンバー #E8A33D の2色まで、最小文字28px程度）
+- 使えるクラス：`table`、棒グラフ（`.bar-row .bar-label .bar-track .bar(.hl) .bar-val`、幅は％で値に比例・0起点）、`.steps .step(.hl) .arrow`、`.check`。足りなければ各HTML内に `<style>` を追加してよい（濃紺 #1F3A5F／アンバー #E8A33D の2色まで、最小28px）
 - 書き出し：`node logs/note-images/_template/render.js logs/note-images/<slug>`（1280×720・2倍）。`OVERFLOW` が出たら直す
 - **書き出したPNGは必ず Read で開いて目視確認**（はみ出し・重なり・文字化け・数値の誤り）
 - 図の数値は出典表にあるものだけ。図と本文の数値を一致させる
