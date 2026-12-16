@@ -203,3 +203,18 @@
 | 図2 fig02_task-types | 任せられること・苦手なこと | 「何を任せるか」を作業の性質で3つに分ける考え方を表で示す | 比較表 | V1・V2・G3・G4 をもとにした当社の整理 | AI事業者ガイドライン（第1.2版）、OpenAI・Anthropic公式ガイドをもとに当社作成 |
 | 図3 fig03_three-steps | 線の引き方 | いきなり全体を任せず、段階を踏む流れ | ステップ図 | W3 | 総務省「令和8年版 情報通信白書」2026年7月（図表Ⅰ-2-1-23をもとに当社作成） |
 | 図4 fig04_checklist | 線の引き方（チェック） | 読者が自社で確認する項目 | チェックリスト | 当社作成（V1・V2・G3〜G5・W4 を参考） | 参考：OpenAI・Anthropic公式ガイド、AI事業者ガイドライン（第1.2版） |
+
+## 追補（2026-12-16・本文執筆時の再確認）
+
+本文執筆担当が、本文で使う出典を原文で再確認した。新しい数値は追加していない。
+
+| # | 再確認の内容 | 方法 | 結果 |
+|---|---|---|---|
+| V1 | OpenAI "A practical guide to building agents" の p.4・p.6・p.31 の引用 | PDF を取得し pdftotext でテキスト化 | 研究ファイルの引用（"Agents are systems that independently accomplish tasks on your behalf." "Otherwise, a deterministic solution may suffice." "High-risk actions: Actions that are sensitive, irreversible, or have high stakes should ..." "Plan for human intervention"）が原文に一致 |
+| V2 | Anthropic "Building effective agents" の引用（旧メモの「要約モデル経由・要再確認」を解消） | ページ HTML を取得しタグ除去後に文字列検索 | 5つの引用文はすべて原文に一字一句一致。公開日 "Published Dec 19, 2024"（構造化データ datePublished 2024-12-19、dateModified 2026-10-09） |
+| V2 注記 | ページ冒頭の注記 | 同上 | > Note: Much of the tooling landscape described in this post has changed since December 2024. 　→ 本文では「設計の考え方」だけを引用し、ツールや製品の話には触れない。参考文献に公開日を明記する |
+| I1・I3・I4 | IPA「DX動向2026」本文の 63.3%／31.8%／50.1% | PDF を pdftotext でテキスト化して検索 | 研究ファイルの抜粋と一致 |
+| W1・W2・W3 | 白書 68.9%、大企業74.0%・中小企業58.1%、27.0%、中小企業45.6%、「自律的に実行させるべきか」 | 同上 | 一致（図表Ⅰ-2-1-3 のテキスト抽出で「中小企業 11.9 26.9 10.6 45.6 5.0」を確認） |
+
+### 表記方針の変更
+- OpenAI・Anthropic は、本文で「AI開発企業（OpenAI社・Anthropic社）が公開している設計ガイド」と**発行主体として社名を明記**する（出典の透明性を優先）。製品名・機能・料金・性能には触れない方針は維持する。
