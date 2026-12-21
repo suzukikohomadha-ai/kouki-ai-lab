@@ -251,6 +251,7 @@ window.AI_STATE = {
     { id: "T227", title: "learningBOX受講動画の一括取得・文字起こしスクリプト作成（オーナー許可済み・共通）", owner: "ノヴァ", status: "review", progress: 90, hint: "スクリプト完成。ログイン必須の擬似サイトで、ログイン→巡回→保存→文字起こしが通ることを確認済み。PyAV 19との非互換を見つけて固定済み。次は社長のPCで、READMEの3章（1講座だけの試運転）を実行して結果を教えてもらう", cmd: "T227：試運転しました。結果は〇〇", log: [ { time: "now", text: "社長より依頼（方法2：Playwright＋yt-dlp＋Whisperの一括処理）。着手" }, { time: "now", text: "lbt.py（login/crawl/capture/download/transcribe/all）とREADMEを作成。擬似サイトで動作確認済み。実サイト・日本語音声での精度は未確認" } ], deliverables: [ { title: "一括取得・文字起こしツール 手順書", type: "md", at: "now", path: "scripts/learningbox-transcribe/README.md" }, { title: "ツール本体 lbt.py", type: "code", at: "now", path: "scripts/learningbox-transcribe/lbt.py" } ] },
     { id: "T228", title: "『繋』3Dサイト：「新宿の街に見えない」原因調査（コホマダAI）", owner: "ノヴァ", status: "done", progress: 100, urgency: "mid", importance: "high", hint: "公開中Artifact（8/20版・半径150m）のコードを読み、原因5点を特定：①霧が18〜90mと濃く大型ビルが消える②看板が汎用24語のランダム表示で小さく少ない③全建物が同じ窓模様の押し出し箱④新宿の目印なし（実名不使用方針）⑤通行人10人・車なし・星空。公開版は8/21の320m化より古い可能性。実画面スクショは未確認（ボット判定で開けず）。次は社長判断3点（直す版／実在への寄せ方／目指すイメージ）", cmd: "T228、最新版を直す。目指すのは東口の繁華街", log: [ { time: "now", text: "社長より『繋』の改善に向け、まず新宿らしさ不足の原因調査を依頼" }, { time: "now", text: "公開版のビルド済みコードを直接解析し、報告書v1を作成（アオイ監査は未実施）" } ], deliverables: [ { title: "繋TSUNAGU新宿らしさ不足の原因調査_v1", type: "md", at: "now", path: "logs/kohomada_2026-12-21_繋TSUNAGU_新宿らしさ不足の原因調査_v1.md" } ] },
     { id: "T229", title: "『繋』3Dサイト：最新版の街並みを新宿の繁華街らしく改修（コホマダAI）", owner: "ノヴァ", status: "done", progress: 100, urgency: "mid", importance: "high", hint: "公開ページ2つとも最新版に反映済み（社長が共有メニューで切り替え）。残り：実機FPS測定・アオイ監査は未実施。最新版（koki-portfolio）を修正し、ブランチclaude/tsunagu-shinjuku-streetsにpush済み（本番・公開Artifactへの反映はまだ）。①外壁：窓が階数ぶん並ぶよう修正（黒い板・縦縞の原因はテクスチャの貼り方の不具合だった）②看板：店舗・壁面・袖・屋上の看板を追加し、路上から文字が読める大きさに③歩行者10→80人を道路沿いに④霧を35〜200mに広げ、夜空を都心の明るい夜空に。draw callは1301→809に減少。実機GPUでのFPSは未測定。残る判断：実在への寄せ方・目指すイメージ・鏡のような地面の削除・公開版への反映", cmd: "T229、アオイに監査してもらって", log: [ { time: "now", text: "社長より「最新版を直す」の指示" }, { time: "now", text: "外壁・看板・歩行者・霧と夜空を修正。typecheck/lint/build成功、前後スクショで目視確認、draw call 1301→809" }, { time: "now", text: "koki-portfolioのブランチclaude/tsunagu-shinjuku-streetsにcommit・push（mainへのマージ・公開はまだ）" }, { time: "now", text: "社長指示で地面の映り込み（SSR）を削除。確認用の非公開ページを作成" }, { time: "now", text: "社長承認により公開ページに新しい版を保存。公開リンクは旧版に固定されているため、共有メニューでの切り替え待ち" }, { time: "now", text: "横断歩道（49か所）と街灯を追加し、ブランチにpush。確認用ページが『公開』設定になっていたため、更新は社長の承認待ちで保留" }, { time: "now", text: "社長承認により横断歩道と街灯の版を両ページに保存。改修版ページは即時反映、もとの公開ページは共有メニューでの版切り替え待ち" }, { time: "now", text: "社長が共有メニューで、もとの公開ページを最新版に切り替え（社長報告。こちらからは表示版を確認できない）" }, { time: "now", text: "斜めに浮いた白い板（道路帯の回転順序の不具合）を修正。東口の繁華街に寄せて、縦に連なる袖看板・街頭ビジョン（抽象映像）・車44台・暗い舗装を追加。確認用ページを更新" } ], deliverables: [ { title: "koki-portfolio ブランチ claude/tsunagu-shinjuku-streets", type: "link", at: "now", url: "https://github.com/suzukikohomadha-ai/koki-portfolio/tree/claude/tsunagu-shinjuku-streets" }, { title: "確認用ページ（非公開・改修版12/21）", type: "link", at: "now", url: "https://claude.ai/artifact/5A3N2zGvfySvCqdHtwNznv" } ] },
+    { id: "T230", title: "『繋』3Dサイト改修（T229）のアオイ監査（コホマダAI）", owner: "アオイ", status: "review", progress: 100, urgency: "mid", importance: "high", hint: "判定REVISE。公開中のコードはPASS WITH CONDITIONS（商標リスクなし・OSM出典あり・reduced-motion対応済み）。直すのは主に記録類：①版IDの食い違い（報告書v1は1787232226-397e、閲覧者に固定されていたのは1787120252-cfa1）②T229のhintに古い記述と矛盾が残る③社長報告の版切り替えを確定事実として記載④コードのコメントが報告書に無い節を引用⑤報告書v1が古い（v2が必要）⑥袖看板の段数表記が1階ずれ。コード面：歩行者が車道上に立つ可能性（要修正）。社長の作業：公開ページの表示版の確認、実機FPS測定、看板の語（パチンコ等）がブランドに合うかの判断", cmd: "T230、記録の修正と歩行者の位置の修正を進めて", log: [ { time: "now", text: "社長よりアオイへの監査依頼" }, { time: "now", text: "アオイ監査完了：判定REVISE（コードはPASS WITH CONDITIONS、記録類にREVISE）" } ], deliverables: [] },
   ],
   proposals: [],
 
@@ -265,7 +266,7 @@ window.AI_STATE = {
     { name: "ノヴァ", status: "idle", taskId: "" },
     { name: "ミナ", status: "idle", taskId: "" },
     { name: "リョウ", status: "idle", taskId: "" },
-    { name: "アオイ", status: "review", taskId: "T111" },
+    { name: "アオイ", status: "idle", taskId: "" },
   ],
 
   // ルーティン業務：事業（コホマダ／KINOTO／FP）ごとの定型運用（note・Instagram・X等）と対象アカウント。
@@ -348,6 +349,8 @@ window.AI_STATE = {
   ],
 
   activity: [
+    { time: "now", who: "アオイ", text: "🛡️ T230：監査完了、判定REVISE。公開中のコードは商標リスクなし。主に記録の食い違いと、歩行者が車道に立つ点を指摘" },
+    { time: "now", who: "アオイ", text: "🛡️ T230：『繋』3Dサイト改修の監査を開始" },
     { time: "now", who: "アイ", text: "✅ T229：『繋』の公開ページ2つとも最新版に。新宿の街並み改修が見た人にも届く状態になりました（実機FPS測定・アオイ監査は未実施）" },
     { time: "now", who: "ノヴァ", text: "🌐 T229：横断歩道と街灯の版を公開ページに保存。改修版ページは即時反映、もとの公開ページは共有メニューでの切り替え待ち" },
     { time: "now", who: "ノヴァ", text: "🚦 T229：横断歩道と街灯を追加（ブランチにpush済み）。確認用ページが公開設定になっていたため、反映は社長の承認待ち" },
