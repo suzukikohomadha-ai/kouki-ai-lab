@@ -26,6 +26,7 @@ window.AI_STATE = {
   },
 
   tasks: [
+    { id: "T237", title: "『繋』南口の新宿跨線橋（甲州街道が線路をまたぐ橋）の再現", owner: "ノヴァ", status: "review", progress: 95, urgency: "mid", importance: "high", hint: "確認用ページで跨線橋を見て、①公開ページに反映するか ②ホームに歩いて入れる範囲が狭くなった件（約12,600m²→約6,800m²）をこのままでよいか、を決める", cmd: "T237はこの方向でOK、ホームの範囲もこのままでよい", log: [ { time: "now", text: "社長指示「南口の新宿跨線橋を作成。リサーチして忠実に再現」で着手" }, { time: "now", text: "調査（OSM・東京国道事務所の資料・国土地理院の標高）→ 実装（橋の路面と坂・橋の上の道路・桁・柱・高欄・擁壁・覆われた線路47区間）→ 歩行・当たり判定テスト合格。アオイ監査へ" }, { time: "now", text: "アオイ監査 PASS WITH CONDITIONS → 橋の縁の描き方・西の延長（柱78本→49本）・橋の上の道の選び方（24本→19本）を修正。再監査 PASS WITH CONDITIONS（条件A・B）→ 対応済み（再監査不要との判断）。確認用ページ（非公開）を更新。社長確認待ち" } ], deliverables: [ { title: "T237 新宿跨線橋 作業記録 v3", type: "md", at: "now", path: "logs/kohomada_2026-12-22_繋TSUNAGU_新宿跨線橋_v3.md" }, { title: "確認用ページ（非公開）", type: "link", at: "now", url: "https://claude.ai/artifact/V5zFVrhXG8QvPzUUwCjUQQ" } ] },
     { id: "T1", client: "ガチャガチャ案件", title: "ガチャガチャ案件（コホマダ貿易）", owner: "レン", status: "done", progress: 100, hint: "社長確認：完了済み", cmd: "", log: [ { time: "now", text: "社長より完了済みと確認" } ], deliverables: [] },
     { id: "T2", client: "トップパフォーマー案件", title: "トップパフォーマー案件（コホマダ貿易）", owner: "レン", status: "done", progress: 100, hint: "社長確認：完了済み", cmd: "", log: [ { time: "now", text: "社長より完了済みと確認" } ], deliverables: [] },
     { id: "T3", client: "へウラ案件", title: "へウラ案件（コホマダ貿易）", owner: "レン", status: "done", progress: 100, hint: "社長確認：完了済み", cmd: "", log: [ { time: "now", text: "社長より完了済みと確認" } ], deliverables: [] },
